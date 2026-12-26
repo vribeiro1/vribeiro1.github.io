@@ -26,39 +26,101 @@
 \usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.6in]{geometry} % Document margins
 
 \name{Vinícius de Paulo Souza Ribeiro}
-\address{vinicius.ribeiro1@gmail.com \\ \href{https://vribeiro1.github.io/}{https://vribeiro1.github.io}}
+\address{vinicius.ribeiro1@gmail.com \\ \href{https://vribeiro1.github.io/}{vribeiro1.github.io} \\ \href{https://github.com/vribeiro1}{GitHub} \\ \href{https://www.linkedin.com/in/vribeiro1/}{LinkedIn} \\ \href{https://scholar.google.com/citations?user=0FLmaIMAAAAJ&hl=en}{Google Scholar}}
 
 \begin{document}
 
-\begin{rSection}{Academic Education}
+%----------------------------------------------------------------------------------------
+%	SUMMARY
+%----------------------------------------------------------------------------------------
 
-{\bf Doctor of Philosophy (Ph.D.) -- Université de Lorraine} \hfill {Oct 2020 -- Dec 2023} \\
+\begin{rSection}{Summary}
+Machine learning scientist with ten years of experience training deep models on images, speech, audio and text. Currently post-training open-weight LLMs with reinforcement learning for production agents at Fin. Ph.D. in deep learning (Universit\'e de Lorraine / Inria), former Research Scientist Intern at Meta AI Speech, and author of multiple peer-reviewed publications at venues including Interspeech, Speech Communication and a CVPR workshop.
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	PROFESSIONAL EXPERIENCE
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Professional Experience}
+
+\begin{rSubsection}{Fin (formerly Intercom)}{Jan 2024 -- Present}{Senior Machine Learning Scientist}{Dublin, Ireland}
+
+\item Post-trained an open-weight 31B LLM with reinforcement learning from verifiable rewards (GRPO, GDPO) for a new agentic customer-service product, now in closed beta. In A/B tests, it reaches a higher resolution rate than GPT-family models at roughly half the inference cost.
+\item Designed and implemented the reward functions, verifiers and RL pipeline for training agents inside the production agent harness, so the policy learns on the same tools and environment it runs with in deployment.
+\item Developed a turn-level credit assignment method for multi-turn agentic RL, now used in production model training; paper in preparation.
+\item Designed LLM agent systems for Fin AI Agent and improved answer quality through prompt engineering and A/B tests on production traffic.
+
+\end{rSubsection}
+
+\begin{rSubsection}{Loria}{Oct 2020 -- Dec 2023}{Doctoral Researcher (Ph.D. Candidate)}{Nancy, France}
+
+\item Conducted deep learning research on articulatory speech synthesis, training models on real-time MRI and acoustic speech data.
+\item Developed sequence-to-shape models that predict the full vocal tract shape over time from the sequence of phonemes to be articulated, setting a new state of the art (\href{https://github.com/vribeiro1/artspeech}{code}).
+% TODO: add the metric or dataset behind the state-of-the-art claims, e.g. "reducing [metric] by X% over prior work"
+\item Built segmentation models that delineate vocal tract articulators in real-time MRI, setting a new state of the art (\href{https://github.com/vribeiro1/vocal-tract-seg}{code}).
+\item Published two first-author journal papers (Speech Communication, Computer Methods and Programs in Biomedicine) and three first-author conference papers (Interspeech 2021 and 2022, EUSIPCO 2026), plus two co-authored papers (ICPhS 2023, ICA 2022).
+
+\end{rSubsection}
+
+\begin{rSubsection}{Meta AI}{Aug 2022 -- Dec 2022}{Research Scientist Intern}{New York, USA}
+
+\item Compared alignment-based, alignment-free and hybrid training for wake word detection with Meta AI's Speech team; showed that alignment-free models perform best at the target operating point.
+\item Showed that 20\% of the training data is enough to meet the target false-accept and false-reject rates, a lower bound estimated to save over \$1M in speech recording sessions.
+\item First-author publication at Interspeech 2023.
+
+\end{rSubsection}
+
+\begin{rSubsection}{Dasa \& Nexa Digital}{Oct 2018 -- Oct 2020}{Data Science Specialist}{S\~ao Paulo, Brazil}
+
+\item Developed deep learning models for classification and segmentation in CT, MRI, ultrasound and X-ray imaging, deployed in clinical workflows.
+% TODO: add impact if you have it, e.g. "reducing radiologist reporting time by X%"
+\item Built pipelines to extract structured data from unstructured PDF medical reports.
+
+\end{rSubsection}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Education}
+
+{\bf Doctor of Philosophy (Ph.D.) -- Universit\'e de Lorraine} \hfill {Oct 2020 -- Dec 2023} \\
 Computer Science -- Deep Learning, Speech Production \smallskip \\
-Thesis title: \textit{Deep Supervision of the Vocal Tract Shape for Articulatory Synthesis of Speech} \smallskip \\
-\textbf{Extracurricular activities:}
-\begin{itemize}
-    \item 12th Lisbon Machine Learning School -- Instituto Superior Técnico, Lisboa, Portugal (July 2022)
-    \item 4th International School on Deep Learning -- Università Politecnica delle Marche, Universitat Rovira i Virgili \& IRDTA, Las Palmas de Gran Canaria, Spain (July 2021)
-\end{itemize}
+Thesis: \textit{Deep Supervision of the Vocal Tract Shape for Articulatory Synthesis of Speech} \medskip \\
 
-{\bf Master of Science (M. Sc.) -- University of Campinas} \hfill {Aug 2017 -- Aug 2019} \\
+{\bf Master of Science (M.Sc.) -- University of Campinas} \hfill {Aug 2017 -- Aug 2019} \\
 Electrical Engineering -- Deep Learning, Computer Vision \smallskip \\
-Dissertation title: \textit{The Impact of Annotation Quality on Deep Learning for Skin Lesion Segmentation} \smallskip \\
-\textbf{Extracurricular activities:}
-\begin{itemize}
-    \item Summer School on Data Science for Document Analysis and Understanding -- La Rochelle Université \& Inria, France (July 2019)
-\end{itemize}
+Dissertation: \textit{The Impact of Annotation Quality on Deep Learning for Skin Lesion Segmentation} \medskip \\
 
-{\bf Bachelor of Science (B. Sc.) -- University of Campinas} \hfill {Feb 2011 -- Aug 2016} \\
-Electrical Engineering \smallskip \\
-\textbf{Extracurricular activities:}
-\begin{itemize}
-    \item Software Engineering Internship -- Motorola Mobility, Jaguariúna, Brazil (2015 -- 2016)
-    \item Linear Analysis Lab Teaching Assistant -- University of Campinas, Campinas, Brazil (1st Semester, 2015)
-    \item Academic Internship -- Czech Technical University, Prague, Czech Republic (Jan -- Feb 2015)
-    \item Academic Internship -- University of Campinas, Campinas, Brazil -- Funded by PIBITI/CNPq (2014 -- 2015)
-    % \item President of 3E Unicamp -- Junior Enterprise, Campinas, Brazil (2013)
-\end{itemize}
+{\bf Bachelor of Science (B.Sc.) -- University of Campinas} \hfill {Feb 2011 -- Aug 2016} \\
+Electrical Engineering
+
+% Removed extracurriculars, kept here in case you want any back:
+% 12th Lisbon Machine Learning School -- Instituto Superior T\'ecnico, Lisboa, Portugal (July 2022)
+% 4th International School on Deep Learning -- Las Palmas de Gran Canaria, Spain (July 2021)
+% Summer School on Data Science for Document Analysis and Understanding -- La Rochelle, France (July 2019)
+% Software Engineering Internship -- Motorola Mobility, Jaguari\'una, Brazil (2015 -- 2016)
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	SKILLS
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Skills}
+
+\textbf{Post-training:} Reinforcement Learning (GRPO, GDPO), SFT, multi-turn agentic RL, LLM evaluation \\
+\textbf{Tools:} Python, PyTorch \\
+\textbf{Modalities:} text, speech and audio, medical imaging
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	LANGUAGES
+%----------------------------------------------------------------------------------------
 
 \begin{rSection}{Languages}
 
@@ -66,75 +128,7 @@ Electrical Engineering \smallskip \\
 Portuguese & Native \\
 English & Fluent \\
 French & Advanced \\
-
 \end{tabular}
-
-\end{rSection}
-
-\begin{rSection}{Professional Experiences}
-
-The following is a selection of my most recent positions. For a complete work history, visit my \href{https://www.linkedin.com/in/vribeiro1/}{LinkedIn} profile.
-
-\medskip
-
-\begin{rSubsection}{Fin AI}{Jan 2024 -- Current}{Senior Machine Learning Scientist}{Dublin, Ireland}
-
-\item Fine-tune open-source large language models via supervised fine-tuning and reinforcement learning, with a focus on building production-ready agentic AI capabilities
-\item Architect AI agent systems; drive model quality through iterative prompt engineering and rigorous A/B experimentation
-
-\end{rSubsection}
-
-\begin{rSubsection}{Loria}{Oct 2020 -- Dec 2023}{Doctoral Researcher (Ph.D. Candidate)}{Nancy, France}
-
-\item Led deep learning research on articulatory speech synthesis, developing neural network models trained on multimodal physiological and acoustic data
-\item Built models for real-time MRI segmentation, articulatory motion tracking, and speech processing
-\item Published peer-reviewed, state-of-the-art research at top international conferences and in high-impact journals
-
-\end{rSubsection}
-
-\begin{rSubsection}{Meta AI}{Aug 2022 -- Dec 2022}{Research Scientist Intern}{New York, USA}
-
-\item Collaborated with Meta AI's Speech Team to investigate alignment techniques for robust wake word detection
-\item Delivered research resulting in a first-author publication at Interspeech 2023
-
-\end{rSubsection}
-
-\begin{rSubsection}{Dasa \& Nexa Digital}{Oct 2018 -- Oct 2020}{Data Science Specialist}{São Paulo, Brazil}
-
-\item Developed deep learning models for medical image analysis across CT, MRI, ultrasound, and X-ray modalities
-\item Built ML solutions that streamlined clinical workflows and reduced manual effort for medical teams
-\item Designed ETL pipelines to extract structured information from unstructured PDF medical reports
-\item Established data governance and traceability standards across ingestion, processing, and storage workflows
-
-\end{rSubsection}
-
-\end{rSection}
-
-\end{rSection}
-
-\begin{rSection}{Publications}
-
-My work has appeared in premier international venues including \textit{CVPR, Interspeech, and ICA}, as well as high-impact journals such as \textit{Speech Communication} and \textit{Computer Methods and Programs in Biomedicine}, with additional pre-print work on arXiv.
-
-Below is a short list of relevant publications in which I am the first author. For my complete list of publications, visit my \href{https://scholar.google.com/citations?user=0FLmaIMAAAAJ&hl=en}{Google Scholar} profile or my \href{https://vribeiro1.github.io/publications/}{personal website}.
-
-\medskip
-
-\textbf{Automatic Segmentation of Vocal Tract Articulators in Real-Time Magnetic Resonance Imaging} \hfill {2023} \\
-\textit{Vinicius Ribeiro, Karyna Isaieva, Justine Leclere, Jacques Felblinger, Pierre-André Vuissoz, Yves Laprie} \\
-Computer Methods and Programs in Biomedicine \smallskip
-
-\textbf{Autoencoder-Based Tongue Shape Estimation During Continuous Speech} \hfill {2022} \\
-\textit{Vinicius Ribeiro, Yves Laprie} \\
-Interspeech 2022 \smallskip
-
-\textbf{Automatic Generation of the Complete Vocal Tract Shape from the Sequence of Phonemes to be Articulated} \hfill {2022} \\
-\textit{Vinicius Ribeiro, Pierre-André Vuissoz, Karyna Isaieva, Justine Leclere, Yves Laprie} \\
-Speech Communication \smallskip
-
-\textbf{Towards the Prediction of the Vocal Tract Shape from the Sequence of Phonemes to be Articulated} \hfill {2021} \\
-\textit{Vinicius Ribeiro, Karyna Isaieva, Justine Leclere, Pierre-André Vuissoz, Yves Laprie} \\
-Interspeech 2021
 
 \end{rSection}
 
