@@ -23,8 +23,9 @@ layout: default
         <ul>
             <li>Post-trained an open-weight 31B LLM with reinforcement learning from verifiable rewards (GRPO, GDPO) for a new agentic customer-service product, now in closed beta. In A/B tests, it reaches a higher resolution rate than GPT-family models at roughly half the inference cost.</li>
             <li>Designed and implemented the reward functions, verifiers and RL pipeline for training agents inside the production agent harness, so the policy learns on the same tools and environment it runs with in deployment.</li>
-            <li>Developed a turn-level credit assignment method for multi-turn agentic RL, now used in production model training; paper in preparation.</li>
-            <li>Designed LLM agent systems for Fin AI Agent and improved answer quality through prompt engineering and A/B tests on production traffic.</li>
+            <li>Fine-tuned an open-weight LLM with SFT to generate phatic replies (greetings, acknowledgements and other non-informational turns) for Fin AI Agent, matching GPT-family models at lower cost.</li>
+            <li>Trained a multi-task classifier that detects user feedback, follow-up questions and conversation endings in customer-support chats, matching our LLM-based classifier at 97% lower latency (See our <a href="https://fin.ai/research/was-that-helpful-understanding-user-feedback-in-customer-support-ai-agents">blog post</a>).</li>
+            <li>Built and deployed a PII anonymization pipeline around a custom-trained detection model, with 45 pp higher precision and 17 pp higher recall than Microsoft Presidio on internal benchmarks.</li>
         </ul>
 
         <h6>Oct 2020 - Dec 2023 <b>Doctoral Researcher (Ph.D. Candidate) - Loria</b> - Nancy, France</h6>
